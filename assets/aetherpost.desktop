@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Aetherpost
+GenericName=HTTP Proxy and API Client
+Comment=Watch, change and send HTTP requests
+Exec=aetherpost
+Icon=aetherpost
+Terminal=false
+Categories=Development;Network;
+Keywords=http;proxy;api;request;debug;rest;
+StartupWMClass=aetherpost
